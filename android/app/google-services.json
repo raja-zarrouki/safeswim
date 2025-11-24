@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1017038592336",
+    "project_id": "safeswim",
+    "storage_bucket": "safeswim.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1017038592336:android:7cbeb6246cbe8fc6b2f455",
+        "android_client_info": {
+          "package_name": "com.rajaepi.safeswim"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMjesf0GgTRXHuxC0K-TXF3o61CZV-jz4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
